@@ -1,0 +1,54 @@
+
+weather_years: [2020] #[2020,2021,2022,2023]
+
+# key: turbine model name as in atlite
+# value: corresponding turbine name as used in Sisyfos 
+turbine_models: 
+  Vestas_V112_3MW: Onshore_WINDEXIST
+  NREL_ReferenceTurbine_2020ATB_4MW: Onshore_WIND30-39
+  NREL_ReferenceTurbine_2020ATB_5.5MW: Onshore_WIND40-49
+  NREL_ReferenceTurbine_2020ATB_7MW: Onshore_WIND50
+
+resource_areas_filename: 'GADM_CUSTOM_model_regions_areas.gpkg'
+layer_name: 'egypt_adm0'
+region_name: 'Egypt'
+
+features: ['wind', 'influx', 'temperature']
+
+# coordinates for REninja
+solar_coords:
+  Ad_Daqahliyah: {lon: 31.4900, lat: 31.0740}
+  Al_Bahr_al_Ahman: {lon: 33.6156, lat: 27.2786}
+  Al_Buhayrah: {lon: 30.3084, lat: 30.7419}
+  Al_Fayyum: {lon: 30.6512, lat: 29.3475}
+  Al_Gharbiyah: {lon: 31.0565, lat: 30.8755}
+  Al_Iskandariyah: {lon: 29.6982, lat: 30.7864}
+  Al_Ismailiyah: {lon: 32.3778, lat: 30.5108}
+  Al_Jizah: {lon: 30.6807, lat: 29.8566}
+  Al_Minufiyah: {lon: 30.9433, lat: 30.4307}
+  Al_Minya: {lon: 30.5646, lat: 28.1256}
+  Al_Qahirah: {lon: 31.5073, lat: 29.9966}
+  Al_Qalyubuyah: {lon: 31.2803, lat: 30.2750}
+  Al_Usqur: {lon: 32.6739, lat: 25.6399}
+  Al_Wadi_al_Jadid: {lon: 29.8461, lat: 26.7736}
+  Ash_Sharqiyah: {lon: 31.8158, lat: 30.8061}
+  Aswan: {lon: 32.7133, lat: 24.1364}
+  Asyut: {lon: 31.6630, lat: 27.3206}
+  As_Suways: {lon: 32.2190, lat: 29.7634}
+  Bani_Suwayf: {lon: 31.1039, lat: 28.9280}
+  Bur_Said: {lon: 32.2762, lat: 31.1178}
+  Dumyat: {lon: 31.8373, lat: 31.4561}
+  Janub_Sina: {lon: 33.6218, lat: 28.3536}
+  Kafr_ash_Shaykh: {lon: 30.9876, lat: 31.2993}
+  Matrouh: {lon: 28.2361, lat: 30.0966}
+  Qina: {lon: 33.0200, lat: 26.0990}
+  Shamal_Sina: {lon: 33.6164, lat: 30.5433}
+  Suhaj: {lon: 32.1747, lat: 26.6329}
+
+wind_coords:
+  AlBahrAlAhmar: {lon: 32.80902076336705, lat: 28.544677945061164}
+  AlMinya: {lon: 30.064292798099167, lat: 28.450527148797374}
+  AlWadiAlJadid: {lon: 31.02404408261968, lat: 26.34173143183563}
+  AsSuways: {lon: 32.537537054809476, lat: 29.208071130500596}
+  BaniSuwayf: {lon: 31.422512136570337, lat: 29.040763857115433}
+  Matrouh: {lon: 25.83341361980322, lat: 31.02945050773486}

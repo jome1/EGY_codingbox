@@ -1,0 +1,15 @@
+name: egy_codingbox
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - atlite
+  - geopandas
+  - pyyaml
+  - pandas
+  - matplotlib
+  - numpy
+  - jupyter
+  - ipython
+  - ipykernel
+  - fiona

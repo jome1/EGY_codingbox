@@ -1,0 +1,1 @@
+https://github.com/GeodataTools/geodata/tree/master/src/geodata/resources/windturbine

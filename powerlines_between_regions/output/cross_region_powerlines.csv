@@ -1,0 +1,20 @@
+region_1,region_2,voltage,n_lines,total_circuits
+Alexandria,Western Delta,220.0,8,16.0
+Alexandria,Western Delta,500.0,1,1.0
+Cairo,Canal,220.0,9,18.0
+Cairo,Canal,500.0,4,4.0
+Cairo,Middle Delta,220.0,9,18.0
+Cairo,Middle Delta,500.0,5,6.0
+Cairo,Northern Upper,220.0,10,20.0
+Cairo,Northern Upper,500.0,9,11.0
+Cairo,Western Delta,220.0,2,4.0
+Cairo,Western Delta,500.0,1,2.0
+Canal,Middle Delta,220.0,5,10.0
+Canal,Middle Delta,500.0,1,2.0
+Canal,Northern Upper,500.0,1,2.0
+Canal,Southern Upper,220.0,2,4.0
+Canal,Western Delta,500.0,1,1.0
+Middle Delta,Western Delta,220.0,11,22.0
+Middle Delta,Western Delta,500.0,5,9.0
+Northern Upper,Southern Upper,220.0,4,8.0
+Northern Upper,Southern Upper,500.0,9,12.0

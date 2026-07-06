@@ -1,0 +1,3 @@
+# ignore folders with large files
+EGY_weather_data_sisyfos/cutouts
+rooftopPV_potential/global_rooftop_solar/Raster
